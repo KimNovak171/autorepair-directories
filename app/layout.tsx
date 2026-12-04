@@ -121,7 +121,7 @@ export default function RootLayout({
                   </Link>
                 </nav>
               </div>
-              <p className="ml-4 hidden max-w-xs text-right text-xs text-gold-soft sm:block">
+              <p className="ml-4 hidden max-w-xs text-right text-xs text-white/85 sm:block">
                 Trusted Auto Repair directory for drivers.
               </p>
             </div>
